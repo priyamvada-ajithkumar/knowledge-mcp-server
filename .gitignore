@@ -6,3 +6,4 @@ data/company.db
 data/audit.jsonl
 data/tickets.json
 .pytest_cache/
+KNOWLEDGE.md

@@ -83,8 +83,6 @@ PII redaction + untrusted-content wrapping
    tool result → model context
 ```
 
-See **KNOWLEDGE.md** for the full design rationale, concept explanations, and interview preparation.
-
 ## License
 
 MIT
