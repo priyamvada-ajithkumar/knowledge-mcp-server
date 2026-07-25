@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+data/chroma/
+data/company.db
+data/audit.jsonl
+data/tickets.json
+.pytest_cache/

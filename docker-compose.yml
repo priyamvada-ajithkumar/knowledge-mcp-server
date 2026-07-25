@@ -1,0 +1,16 @@
+services:
+  knowledge-mcp:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      KMCP_TRANSPORT: streamable-http
+      KMCP_API_KEYS: ${KMCP_API_KEYS:-change-me-in-prod}
+      KMCP_RATE_LIMIT_PER_MINUTE: "60"
+      KMCP_REDACT_PII: "true"
+    volumes:
+      # Persist the audit log and seeded DB. Mounting the directory (not a
+      # single file) is fresh-clone safe: a single-file bind mount that does
+      # not yet exist on the host is created as a directory and breaks logging.
+      - ./data:/app/data
+    restart: unless-stopped
